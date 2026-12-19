@@ -1697,3 +1697,40 @@ input:focus-visible {
     }
 
 }
+
+
+
+/* Restore cybersecurity orbit animations */
+
+.orbit-ring {
+    animation: orbitSpin 15s linear infinite !important;
+    animation-play-state: running !important;
+}
+
+.ring-one {
+    animation-duration: 15s !important;
+}
+
+.ring-two {
+    animation-duration: 12s !important;
+    animation-direction: reverse !important;
+}
+
+.ring-three {
+    animation-duration: 8s !important;
+}
+
+.ring-four {
+    animation-duration: 6s !important;
+    animation-direction: reverse !important;
+}
+
+@keyframes orbitSpin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
