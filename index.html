@@ -1,0 +1,1217 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Priyanshu Zade - Cybersecurity and Python Developer Portfolio">
+
+    <meta name="theme-color" content="#090d0a">
+
+    <title>Priyanshu Zade | Cybersecurity & Python Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Background Network Animation -->
+
+    <canvas id="networkCanvas" aria-hidden="true"></canvas>
+
+    <!-- CRT Texture -->
+
+    <div class="crt-overlay"></div>
+
+    <!-- Scroll Progress -->
+
+    <div id="scrollProgress"></div>
+
+
+    <!-- NAVIGATION -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                PZ<span>.</span>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#cybersecurity">Cybersecurity</a>
+                <a href="#python">Python</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+            <div class="online-status">
+                <span class="status-dot"></span>
+                SYSTEM ONLINE
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero container" id="home">
+
+            <div class="hero-content">
+
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    Open to internship opportunities
+                </div>
+
+                <p class="section-label">
+                    &gt; INITIALIZING PORTFOLIO...
+                </p>
+
+                <h1>
+                    Priyanshu<br>
+                    Zade<span>.</span>
+                </h1>
+
+                <h2 class="hero-role">
+                    Cybersecurity | Python Developer
+                </h2>
+
+                <div class="typing-wrapper">
+                    <span class="prompt">&gt; </span>
+                    <span id="typingText"></span>
+                    <span class="typing-cursor">_</span>
+                </div>
+
+                <p class="hero-description">
+                    Exploring security operations, understanding
+                    computer networks and building practical
+                    solutions with Python.
+                </p>
+
+                <div class="button-group">
+
+                    <a href="#projects" class="btn primary">
+                        Explore Projects ↗
+                    </a>
+
+                    <a href="#terminal" class="btn secondary">
+                        &gt;_ Open Terminal
+                    </a>
+
+                </div>
+
+                <div class="hero-socials">
+
+                    <a href="https://github.com/Priyanshuf90"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/priyanshu-zade-aa8a6b27b"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        LinkedIn ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ANIMATED CYBERSECURITY ORBIT -->
+
+            <div class="orbit-wrapper" aria-hidden="true">
+
+                <div class="orbit">
+
+                    <div class="orbit-ring ring-one"></div>
+                    <div class="orbit-ring ring-two"></div>
+                    <div class="orbit-ring ring-three"></div>
+                    <div class="orbit-ring ring-four"></div>
+
+                    <div class="orbit-core">
+
+                        <svg viewBox="0 0 100 110">
+
+                            <path d="M50 5 L90 20 V55
+                                     Q90 85 50 105
+                                     Q10 85 10 55 V20 Z"
+                                  fill="none"
+                                  stroke="currentColor"
+                                  stroke-width="3"/>
+
+                            <path d="M28 43 L40 55 L28 67
+                                     M48 67 H70"
+                                  fill="none"
+                                  stroke="currentColor"
+                                  stroke-width="4"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+
+                        </svg>
+
+                    </div>
+
+                    <span class="orbit-label label-one">
+                        LINUX
+                    </span>
+
+                    <span class="orbit-label label-two">
+                        TCP/IP
+                    </span>
+
+                    <span class="orbit-label label-three">
+                        PYTHON
+                    </span>
+
+                    <span class="orbit-label label-four">
+                        SOC
+                    </span>
+
+                    <span class="orbit-label label-five">
+                        WIRESHARK
+                    </span>
+
+                </div>
+
+                <div class="orbit-caption">
+                    [ SECURITY OPERATIONS ENVIRONMENT ]
+                </div>
+
+            </div>
+
+            <a href="#about" class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <span class="scroll-arrow">↓</span>
+            </a>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+
+        <section id="about" class="section container reveal">
+
+            <p class="section-label">01 / ABOUT ME</p>
+
+            <h2 class="section-title">
+                Understanding systems.<br>
+                <span>Building secure solutions.</span>
+            </h2>
+
+            <div class="about-grid">
+
+                <article class="panel about-description">
+
+                    <div class="panel-label">
+                        &gt; cat about.txt
+                    </div>
+
+                    <p>
+                        I'm Priyanshu Zade, a final-year
+                        Computer Science Engineering student
+                        at G.H. Raisoni University, Amravati.
+                    </p>
+
+                    <p>
+                        My primary career interest is
+                        cybersecurity, particularly security
+                        operations, networking and threat
+                        detection.
+                    </p>
+
+                    <p>
+                        I also work with Python, Flask and SQL
+                        for application development, scripting
+                        and automation. My focus is on learning
+                        through practical projects and
+                        understanding how systems work.
+                    </p>
+
+                </article>
+
+                <div class="academic-grid">
+
+                    <article class="panel stat-card">
+                        <span>EDUCATION</span>
+                        <h3>B.Tech</h3>
+                        <p>Computer Science Engineering</p>
+                    </article>
+
+                    <article class="panel stat-card">
+                        <span>CGPA</span>
+                        <h3>7.10</h3>
+                        <p>Academic Performance</p>
+                    </article>
+
+                    <article class="panel stat-card">
+                        <span>GRADUATION</span>
+                        <h3>2027</h3>
+                        <p>Expected Graduation</p>
+                    </article>
+
+                    <article class="panel stat-card">
+                        <span>LOCATION</span>
+                        <h3>Nagpur</h3>
+                        <p>Maharashtra, India</p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CYBERSECURITY SECTION -->
+
+        <section id="cybersecurity"
+                 class="section container reveal">
+
+            <p class="section-label">02 / CYBERSECURITY</p>
+
+            <h2 class="section-title">
+                Inside the <span>network.</span>
+            </h2>
+
+            <p class="section-description">
+                Explore networking, security operations
+                and interactive technical demonstrations.
+            </p>
+
+
+            <!-- OSI AND TCP/IP LAB -->
+
+            <div class="panel lab-panel">
+
+                <div class="panel-header">
+
+                    <div>
+                        <p class="panel-label">
+                            INTERACTIVE LAB / 01
+                        </p>
+
+                        <h3>Network Architecture</h3>
+                    </div>
+
+                    <div class="button-group model-switch">
+
+                        <button class="btn small selected"
+                                data-model="osi">
+                            OSI Model
+                        </button>
+
+                        <button class="btn small"
+                                data-model="tcp">
+                            TCP/IP Model
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="model-grid">
+
+                    <div id="modelLayers"
+                         class="model-layers">
+                    </div>
+
+                    <div class="layer-details">
+
+                        <span id="layerNumber"
+                              class="layer-number">
+                            07
+                        </span>
+
+                        <p class="panel-label">
+                            SELECTED LAYER
+                        </p>
+
+                        <h3 id="layerTitle">
+                            Application
+                        </h3>
+
+                        <p id="layerDescription"></p>
+
+                        <div class="divider"></div>
+
+                        <p class="panel-label">
+                            EXAMPLES
+                        </p>
+
+                        <div id="layerExamples"
+                             class="tags">
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- NETWORK PACKET SIMULATION -->
+
+            <div class="panel lab-panel">
+
+                <div class="panel-header">
+
+                    <div>
+                        <p class="panel-label">
+                            INTERACTIVE LAB / 02
+                        </p>
+
+                        <h3>Network Packet Simulation</h3>
+                    </div>
+
+                    <span class="simulation-badge">
+                        SIMULATION
+                    </span>
+
+                </div>
+
+                <div class="network-diagram"
+                     id="networkDiagram">
+
+                    <div class="network-node">
+
+                        <svg viewBox="0 0 64 64">
+                            <rect x="6" y="8"
+                                  width="52" height="35"
+                                  rx="4"/>
+                            <path d="M32 43 V54
+                                     M19 54 H45"/>
+                        </svg>
+
+                        <h4>CLIENT</h4>
+                        <small>192.168.1.10</small>
+
+                    </div>
+
+                    <div class="network-wire">
+                        <span class="packet"></span>
+                    </div>
+
+                    <div class="network-node">
+
+                        <svg viewBox="0 0 64 64">
+                            <rect x="6" y="30"
+                                  width="52" height="22"
+                                  rx="4"/>
+                            <path d="M15 30 V12
+                                     M49 30 V12"/>
+                            <circle cx="18" cy="41" r="2"/>
+                            <circle cx="28" cy="41" r="2"/>
+                            <circle cx="38" cy="41" r="2"/>
+                        </svg>
+
+                        <h4>ROUTER</h4>
+                        <small>192.168.1.1</small>
+
+                    </div>
+
+                    <div class="network-wire">
+                        <span class="packet"></span>
+                    </div>
+
+                    <div class="network-node">
+
+                        <svg viewBox="0 0 64 64">
+                            <rect x="9" y="5"
+                                  width="46" height="15"
+                                  rx="3"/>
+                            <rect x="9" y="25"
+                                  width="46" height="15"
+                                  rx="3"/>
+                            <rect x="9" y="45"
+                                  width="46" height="15"
+                                  rx="3"/>
+                            <path d="M18 12 H22
+                                     M18 32 H22
+                                     M18 52 H22"/>
+                        </svg>
+
+                        <h4>SERVER</h4>
+                        <small>203.0.113.10</small>
+
+                    </div>
+
+                </div>
+
+                <div class="network-stats">
+
+                    <div>
+                        <span>PROTOCOL</span>
+                        <strong>TCP</strong>
+                    </div>
+
+                    <div>
+                        <span>DESTINATION PORT</span>
+                        <strong>443</strong>
+                    </div>
+
+                    <div>
+                        <span>SIMULATED PACKETS</span>
+                        <strong id="packetCount">0</strong>
+                    </div>
+
+                    <div>
+                        <span>STATUS</span>
+                        <strong id="networkStatus">IDLE</strong>
+                    </div>
+
+                </div>
+
+                <div class="button-group">
+
+                    <button id="packetButton"
+                            class="btn primary">
+                        ▶ Transmit Packets
+                    </button>
+
+                    <button id="resetNetwork"
+                            class="btn secondary">
+                        Reset
+                    </button>
+
+                </div>
+
+                <p class="lab-note">
+                    Educational simulation — not live network traffic.
+                </p>
+
+            </div>
+
+
+            <!-- CYBERSECURITY SKILLS -->
+
+            <div class="card-grid">
+
+                <article class="panel skill-card">
+
+                    <div class="skill-icon">[01]</div>
+
+                    <h3>Networking</h3>
+
+                    <p>
+                        Understanding network communication,
+                        addressing and protocols.
+                    </p>
+
+                    <div class="tags">
+                        <span>TCP/IP</span>
+                        <span>HTTP</span>
+                        <span>ARP</span>
+                        <span>MAC</span>
+                    </div>
+
+                </article>
+
+                <article class="panel skill-card">
+
+                    <div class="skill-icon">[02]</div>
+
+                    <h3>Linux & Kali Linux</h3>
+
+                    <p>
+                        Linux fundamentals, terminal commands
+                        and operating system concepts.
+                    </p>
+
+                    <div class="tags">
+                        <span>Linux</span>
+                        <span>Bash Basics</span>
+                        <span>CLI</span>
+                    </div>
+
+                </article>
+
+                <article class="panel skill-card">
+
+                    <div class="skill-icon">[03]</div>
+
+                    <h3>Security Operations</h3>
+
+                    <p>
+                        Learning packet analysis, security logs
+                        and suspicious activity detection.
+                    </p>
+
+                    <div class="tags">
+                        <span>Wireshark</span>
+                        <span>SOC</span>
+                        <span>Log Analysis</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <!-- INTERACTIVE TERMINAL -->
+
+            <div class="terminal-window" id="terminal">
+
+                <div class="terminal-header">
+
+                    <div class="window-controls">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+
+                    <span>visitor@priyanshu-terminal:~</span>
+
+                    <button id="terminalClear"
+                            class="btn small">
+                        Clear
+                    </button>
+
+                </div>
+
+                <div class="terminal-body">
+
+                    <div class="terminal-banner">
+
+                        <h3>PRIYANSHU ZADE</h3>
+
+                        <p>Cybersecurity | Python Developer</p>
+
+                    </div>
+
+                    <div id="terminalOutput"
+                         class="terminal-output"
+                         aria-live="polite">
+
+                        <p class="green-text">
+                            [ OK ] Portfolio terminal initialized.
+                        </p>
+
+                        <p>
+                            Welcome, visitor.
+                        </p>
+
+                        <p>
+                            Type 'help' to view available commands.
+                        </p>
+
+                    </div>
+
+                    <form id="terminalForm"
+                          class="terminal-input">
+
+                        <label for="commandInput">
+                            visitor@priyanshu:~$
+                        </label>
+
+                        <input id="commandInput"
+                               type="text"
+                               autocomplete="off"
+                               spellcheck="false"
+                               autocapitalize="off"
+                               placeholder="Enter command...">
+
+                        <button type="submit"
+                                class="btn small">
+                            Enter ↵
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <div class="terminal-shortcuts">
+
+                    <button class="btn small"
+                            data-command="help">help</button>
+
+                    <button class="btn small"
+                            data-command="whoami">whoami</button>
+
+                    <button class="btn small"
+                            data-command="skills">skills</button>
+
+                    <button class="btn small"
+                            data-command="ls">ls</button>
+
+                    <button class="btn small"
+                            data-command="projects">projects</button>
+
+                    <button class="btn small"
+                            data-command="contact">contact</button>
+
+                </div>
+
+                <div class="terminal-footer">
+
+                    <span>
+                        <i class="status-dot"></i>
+                        TERMINAL ACTIVE
+                    </span>
+
+                    <span id="terminalClock"></span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PYTHON DEVELOPMENT SECTION -->
+
+        <section id="python"
+                 class="section container reveal">
+
+            <p class="section-label">
+                03 / PYTHON DEVELOPMENT
+            </p>
+
+            <h2 class="section-title">
+                Code. Automate. <span>Solve.</span>
+            </h2>
+
+            <p class="section-description">
+                Building practical applications and
+                exploring security automation with Python.
+            </p>
+
+            <div class="card-grid">
+
+                <article class="panel skill-card">
+
+                    <div class="skill-icon">&lt;/&gt;</div>
+
+                    <h3>Python Programming</h3>
+
+                    <p>
+                        Programming fundamentals, file
+                        handling and scripting.
+                    </p>
+
+                    <div class="tags">
+                        <span>Python</span>
+                        <span>C</span>
+                        <span>C++</span>
+                    </div>
+
+                </article>
+
+                <article class="panel skill-card">
+
+                    <div class="skill-icon">{ }</div>
+
+                    <h3>Backend Development</h3>
+
+                    <p>
+                        Application development using
+                        Flask and SQL databases.
+                    </p>
+
+                    <div class="tags">
+                        <span>Flask</span>
+                        <span>SQL</span>
+                    </div>
+
+                </article>
+
+                <article class="panel skill-card">
+
+                    <div class="skill-icon">&gt;_</div>
+
+                    <h3>Automation</h3>
+
+                    <p>
+                        Python scripting for repetitive
+                        tasks and security-related workflows.
+                    </p>
+
+                    <div class="tags">
+                        <span>Scripting</span>
+                        <span>Automation</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <!-- INTERACTIVE PYTHON PLAYGROUND -->
+
+            <div class="panel lab-panel python-lab">
+
+                <div class="panel-header">
+
+                    <div>
+
+                        <p class="panel-label">
+                            INTERACTIVE LAB / 03
+                        </p>
+
+                        <h3>Security Log Analyzer</h3>
+
+                    </div>
+
+                    <span class="simulation-badge">
+                        PYTHON DEMO
+                    </span>
+
+                </div>
+
+                <div class="python-grid">
+
+                    <div class="code-editor">
+
+                        <div class="editor-header">
+                            <span class="status-dot"></span>
+                            security_analyzer.py
+                        </div>
+
+                        <pre><code><span class="syntax-keyword">from</span> collections <span class="syntax-keyword">import</span> Counter
+
+<span class="syntax-comment"># Sample authentication logs</span>
+failed_ips = [
+    <span class="syntax-string">"192.168.1.50"</span>
+] * failed_attempts
+
+attempts = Counter(failed_ips)
+
+<span class="syntax-keyword">for</span> ip, count <span class="syntax-keyword">in</span> attempts.items():
+    <span class="syntax-keyword">if</span> count >= threshold:
+        print(<span class="syntax-string">f"[ALERT] {ip}"</span>)
+        print(<span class="syntax-string">f"Attempts: {count}"</span>)
+    <span class="syntax-keyword">else</span>:
+        print(<span class="syntax-string">"No threshold alert"</span>)</code></pre>
+
+                    </div>
+
+                    <div class="simulation-controls">
+
+                        <p class="panel-label">
+                            CONFIGURE SIMULATION
+                        </p>
+
+                        <label for="failedAttempts">
+                            Failed login attempts:
+                            <strong id="attemptValue">5</strong>
+                        </label>
+
+                        <input type="range"
+                               id="failedAttempts"
+                               min="1"
+                               max="20"
+                               value="5">
+
+                        <label for="threshold">
+                            Detection threshold:
+                            <strong id="thresholdValue">5</strong>
+                        </label>
+
+                        <input type="range"
+                               id="threshold"
+                               min="2"
+                               max="15"
+                               value="5">
+
+                        <button id="runPython"
+                                class="btn primary">
+                            ▶ Run Simulation
+                        </button>
+
+                        <div class="simulation-output">
+
+                            <div class="panel-label">
+                                OUTPUT
+                            </div>
+
+                            <pre id="pythonOutput"
+                                 aria-live="polite">Waiting for execution...</pre>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <p class="lab-note">
+                    Browser-based simulation of Python logic.
+                    Repeated failures are an indicator, not
+                    confirmation of an attack.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+
+        <section id="projects"
+                 class="section container reveal">
+
+            <p class="section-label">04 / PROJECTS</p>
+
+            <h2 class="section-title">
+                Selected <span>work.</span>
+            </h2>
+
+            <div class="project-grid">
+
+                <article class="panel project-card">
+
+                    <div class="project-visual">
+
+                        <svg viewBox="0 0 300 160">
+
+                            <g fill="none"
+                               stroke="currentColor"
+                               stroke-width="1.5">
+
+                                <rect x="105" y="15"
+                                      width="90" height="130"
+                                      rx="8"/>
+
+                                <path d="M115 40 V25 H135
+                                         M165 25 H185 V40
+                                         M115 120 V135 H135
+                                         M165 135 H185 V120"/>
+
+                                <ellipse cx="150" cy="63"
+                                         rx="21" ry="26"/>
+
+                                <path d="M119 115
+                                         Q150 80 181 115"/>
+
+                                <path d="M30 80 H105
+                                         M195 80 H270"
+                                      stroke-dasharray="4 5"/>
+
+                                <circle cx="30" cy="80" r="8"/>
+                                <circle cx="270" cy="80" r="8"/>
+
+                            </g>
+
+                            <line class="scan-beam"
+                                  x1="110" y1="30"
+                                  x2="190" y2="30"
+                                  stroke="currentColor"
+                                  stroke-width="2"/>
+
+                        </svg>
+
+                        <span>BIOMETRIC RECOGNITION SYSTEM</span>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="panel-label">
+                            01 / ACADEMIC PROJECT
+                        </p>
+
+                        <h3>
+                            Multimodal Biometric Attendance System
+                        </h3>
+
+                        <p>
+                            A CNN-based biometric attendance
+                            system using Flask for backend
+                            development and SQL for data storage.
+                        </p>
+
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>CNN</span>
+                            <span>Flask</span>
+                            <span>SQL</span>
+                        </div>
+
+                        <a class="btn secondary"
+                           href="https://github.com/Priyanshuf90"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub Profile ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="panel project-card">
+
+                    <div class="project-visual log-visual">
+
+                        <div class="log-line">
+                            [INFO] Authentication event
+                        </div>
+
+                        <div class="log-line">
+                            [FAIL] Login failed
+                        </div>
+
+                        <div class="log-line">
+                            [FAIL] Login failed
+                        </div>
+
+                        <div class="log-line">
+                            [SCAN] Analyzing source IP
+                        </div>
+
+                        <div class="log-line alert-line">
+                            [ALERT] Suspicious pattern
+                        </div>
+
+                        <span>SECURITY LOG MONITOR</span>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <p class="panel-label">
+                            02 / IN DEVELOPMENT
+                        </p>
+
+                        <h3>
+                            Python Security Log Analyzer
+                        </h3>
+
+                        <p>
+                            A security-focused project designed
+                            to analyze authentication logs,
+                            identify suspicious patterns and
+                            generate alerts for investigation.
+                        </p>
+
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>SOC</span>
+                            <span>Log Analysis</span>
+                        </div>
+
+                        <a href="#python"
+                           class="btn secondary">
+                            View Interactive Demo ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CAREER ROADMAP -->
+
+        <section class="section container reveal"
+                 id="roadmap">
+
+            <p class="section-label">
+                05 / LEARNING ROADMAP
+            </p>
+
+            <h2 class="section-title">
+                The <span>journey.</span>
+            </h2>
+
+            <div class="timeline">
+
+                <article class="timeline-item">
+
+                    <span class="timeline-dot"></span>
+
+                    <div class="panel">
+
+                        <p class="panel-label">
+                            PHASE 01 / FOUNDATION
+                        </p>
+
+                        <h3>Programming Fundamentals</h3>
+
+                        <p>
+                            Python, C, C++ and problem solving.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="timeline-item">
+
+                    <span class="timeline-dot"></span>
+
+                    <div class="panel">
+
+                        <p class="panel-label">
+                            PHASE 02 / NETWORKS
+                        </p>
+
+                        <h3>Networking & Linux</h3>
+
+                        <p>
+                            TCP/IP, ARP, HTTP, Linux fundamentals
+                            and Wireshark packet analysis.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="timeline-item">
+
+                    <span class="timeline-dot"></span>
+
+                    <div class="panel">
+
+                        <p class="panel-label">
+                            PHASE 03 / CURRENT FOCUS
+                        </p>
+
+                        <h3>Security Operations</h3>
+
+                        <p>
+                            Authentication logs, security monitoring
+                            and Python-based detection projects.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <article class="timeline-item">
+
+                    <span class="timeline-dot future"></span>
+
+                    <div class="panel">
+
+                        <p class="panel-label">
+                            PHASE 04 / CAREER GOAL
+                        </p>
+
+                        <h3>Security Analyst</h3>
+
+                        <p>
+                            SOC, Blue Team and defensive
+                            cybersecurity operations.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+
+        <section id="contact"
+                 class="section container reveal">
+
+            <p class="section-label">06 / CONTACT</p>
+
+            <div class="contact-panel panel">
+
+                <div class="contact-icon">&gt;_</div>
+
+                <h2 class="section-title">
+                    Let's <span>connect.</span>
+                </h2>
+
+                <p>
+                    Open to cybersecurity and Python
+                    development internship opportunities.
+                </p>
+
+                <div class="button-group">
+
+                    <a href="https://github.com/Priyanshuf90"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn primary">
+                        GitHub ↗
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/priyanshu-zade-aa8a6b27b"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn secondary">
+                        LinkedIn ↗
+                    </a>
+
+                    <a href="mailto:zadepriyanshu98@gmail.com"
+                       class="btn secondary">
+                        Email ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+                <a href="#home" class="logo">
+                    PZ<span>.</span>
+                </a>
+
+                <p>
+                    Cybersecurity | Python Developer
+                </p>
+            </div>
+
+            <p>
+                © <span id="year">2026</span>
+                Priyanshu Zade
+            </p>
+
+            <a href="#home" class="btn small">
+                Back to top ↑
+            </a>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
